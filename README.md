@@ -7,6 +7,16 @@
 An end-to-end data analytics and statistical investigation of more than **1.06 million e-commerce transaction records**, examining customer purchasing behavior, revenue concentration, product performance, international markets, temporal patterns, and customer-level Average Transaction Value (ATV).
 
 ---
+## Dataset
+
+This project uses the **UCI Online Retail II** dataset, which contains over one million transaction records across two years.
+
+Due to GitHub's file-size limitations, the original dataset is not included in this repository. You can access and download it directly from the official UCI Machine Learning Repository:
+
+**[Download the Online Retail II Dataset – UCI Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii)**
+
+*Note: The dataset was obtained from the official UCI repository and processed locally for this analysis.*
+---
 
 ## 1. Project Overview
 
@@ -651,25 +661,13 @@ Beyond the numerical findings, the project provided practical experience in data
 
 ## 13. Repository Structure
 
-Update this structure to match the actual files committed to the repository.
-
 ```text
-project/
-│
-├── data/
-│   └── README.md
-│
+UCI retail store II/
+
 ├── notebooks/
 │   └── E_commerce.ipynb
-│
-├── figures/
-│   └── [Exported charts and diagnostic plots]
-│
 ├── reports/
 │   └── [Final project report]
-│
-├── requirements.txt
-│
 └── README.md
 ```
 
@@ -678,7 +676,7 @@ The original dataset can be downloaded from the UCI Machine Learning Repository 
 ---
 
 ## 14. Requirements
-
+- dataset: https://archive.ics.uci.edu/ml/datasets/online+retail+II
 - Python 3.10 or later
 - Jupyter Notebook
 - pandas
@@ -697,6 +695,6 @@ The original dataset can be downloaded from the UCI Machine Learning Repository 
 
 Third-Year Statistics Student | Aspiring Data Analyst
 
-- LinkedIn: [Insert LinkedIn Profile]
+- LinkedIn: [www.linkedin.com/in/hamzaelziady]
 - Email: [hamza.elziady@gmail.com]
 
